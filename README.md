@@ -3,8 +3,7 @@
 React Ecommerce Application
 
 GitHub Repository:
-(PASTE AFTER PUSH)
-
+https://github.com/Keshav123-rawat/ShoppyGlobe-Project
 Features:
 
 * Product Listing
